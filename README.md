@@ -2,6 +2,8 @@
 
 [Voir la présentation de MindOdyssey](https://loukan42.github.io/MindOdyssey-public/)
 
+[Jouer à la démo](https://loukan42.github.io/MindOdyssey-public/demo/) — l'acte 1, la Préhistoire. À essayer sur un ordinateur.
+
 Jeu éducatif d'aventure et de construction pour le **CE1 à la 6ᵉ**, 7-12 ans.
 Dix époques réelles, soixante missions sourcées, un village qui grandit.
 Sans classement entre enfants, sans note, sans compte à créer pour l’enfant.
@@ -11,6 +13,8 @@ Sans classement entre enfants, sans note, sans compte à créer pour l’enfant.
 Ce dépôt ne contient **que la page publiée** : `index.html`, `favicon.svg`,
 `assets/` et `theme/`. C'est la sortie d'un build, pas des fichiers à modifier —
 les sources vivent dans le dépôt de conception, qui reste privé.
+
+`demo/` est la démo jouable, construite elle aussi. Elle ne s'enlève pas quand la page est mise à jour.
 
 ## Publier
 

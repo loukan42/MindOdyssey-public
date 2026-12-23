@@ -1,0 +1,66 @@
+{
+  "colonnes": 4,
+  "lignes": 3,
+  "cases": [
+    {
+      "id": "fir_sapling",
+      "nom": "fir_sapling_a",
+      "largeur": 0.649,
+      "hauteur": 0.98
+    },
+    {
+      "id": "fir_sapling",
+      "nom": "fir_sapling_b",
+      "largeur": 0.659,
+      "hauteur": 0.98
+    },
+    {
+      "id": "fir_sapling",
+      "nom": "fir_sapling_c",
+      "largeur": 0.829,
+      "hauteur": 0.98
+    },
+    {
+      "id": "pine_sapling_small",
+      "nom": "pine_sapling_small_b",
+      "largeur": 0.496,
+      "hauteur": 0.98
+    },
+    {
+      "id": "pine_sapling_small",
+      "nom": "pine_sapling_small_a",
+      "largeur": 0.594,
+      "hauteur": 0.98
+    },
+    {
+      "id": "pine_sapling_small",
+      "nom": "pine_sapling_small_c",
+      "largeur": 0.523,
+      "hauteur": 0.98
+    },
+    {
+      "id": "shrub_04",
+      "nom": "shrub_04",
+      "largeur": 0.522,
+      "hauteur": 0.98
+    },
+    {
+      "id": "shrub_04",
+      "nom": "shrub_04",
+      "largeur": 0.548,
+      "hauteur": 0.98
+    },
+    {
+      "id": "shrub_04",
+      "nom": "shrub_04",
+      "largeur": 0.64,
+      "hauteur": 0.98
+    },
+    {
+      "id": "shrub_04",
+      "nom": "shrub_04",
+      "largeur": 0.692,
+      "hauteur": 0.98
+    }
+  ]
+}
