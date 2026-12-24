@@ -1,3 +1,21 @@
+MindOdyssey
+
+Quand Tao parle de près, son visage vient de MetaHuman, un outil d'Unreal Engine.
+MindOdyssey n'est ni fait, ni soutenu, ni vérifié par Epic Games.
+
+MindOdyssey uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+Conditions d'utilisation
+
+En jouant à MindOdyssey, vous pouvez utiliser les éléments d'Unreal Engine qu'il contient, seulement pour y jouer. Ils sont fournis tels quels. Epic Games, ses sociétés affiliées, ses concédants et ses prestataires ne font aucune déclaration, ne donnent aucune garantie, n'acceptent aucune condition et n'ont aucune responsabilité à leur sujet, dans les limites permises par la loi.
+
+Terms of use
+
+By playing MindOdyssey, you may use the Unreal Engine elements embedded in it, only as needed to play. They are provided "as is". To the fullest extent permitted by law, Epic Games, its affiliates, licensors and service providers disclaim all representations, warranties, conditions and liabilities related to them.
+
+------------------------------------------------------------------------
+
 @fontsource/cinzel 5.3.0
 
 Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
